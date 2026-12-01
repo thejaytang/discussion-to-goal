@@ -180,3 +180,8 @@ Maintainers: start with [AGENTS.md](AGENTS.md) and [PROJECT_STATE.md](PROJECT_ST
 ## 7. License
 
 [MIT](LICENSE) © 2026 Jay Tang.
+
+<!-- storage-location -->
+---
+
+Storage: materials for this project that are not code (data, documents, large files), if any, are kept in the owner's Google Drive at `归档/ai-lab/discussion-to-goal/`.
